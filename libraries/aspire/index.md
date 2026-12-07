@@ -16,7 +16,7 @@ The Chroma integrations for Aspire are part of the Aspire Community Toolkit, mer
 ## What they do
 
   * [CommunityToolkit.Aspire.Hosting.Chroma](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Chroma): for the AppHost: `AddChroma`, `WithDataVolume`, `WithDataBindMount`. Image `chromadb/chroma:1.5.9`, health check on `/api/v2/heartbeat`. It needs Aspire 17.
-  * [CommunityToolkit.Aspire.Chroma](https://www.nuget.org/packages/CommunityToolkit.Aspire.Chroma): for a service: `AddChromaClient`, `AddKeyedChromaClient`, with ChromaDotNet.Client, a health check, traces and metrics. It connects to a Chroma server or to Chroma Cloud.
+  * [CommunityToolkit.Aspire.Chroma](https://www.nuget.org/packages/CommunityToolkit.Aspire.Chroma): for a service: `AddChromaClient`, `AddKeyedChromaClient`, with ChromaDotNet.Client, a health check, traces and metrics. It connects to a Chroma server or to distributed Chroma, the one Chroma Cloud runs on: on Chroma Cloud, or installed elsewhere with `Distributed=true` in the connection string.
 
 [ChromaDotNet.Aspire.Hosting](https://www.nuget.org/packages/ChromaDotNet.Aspire.Hosting) is deprecated: it moved to CommunityToolkit.Aspire.Hosting.Chroma. An AppHost on Aspire 13 can keep using its 0.2.10, with the same `AddChroma`, `WithDataVolume` and `WithDataBindMount`: CommunityToolkit.Aspire.Hosting.Chroma needs Aspire 17.
 

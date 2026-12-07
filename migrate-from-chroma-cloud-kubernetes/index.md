@@ -6,7 +6,7 @@ Source: https://chromadotnet.org/migrate-from-chroma-cloud-kubernetes/
 
 **Disclaimer.** This guide is provided as is, without warranty of any kind, as stated in the Apache License 2.0. Your data, versions and setup may behave differently. Back up your data and test the migration on a copy first. You are responsible for your data and for every migration you run.
 
-Chroma Cloud stops accepting writes on 7 December 2026 and stops serving reads on 22 December 2026 ([Chroma's notice](https://www.trychroma.com/cloud-wind-down)). Distributed Chroma is the open-source, multi-service form of Chroma that Chroma Cloud is built on. It runs on Kubernetes, and it has what open-source Chroma refuses on a single node: the Search API, sparse vectors, BM25, SPANN and collection fork.
+Chroma Cloud takes no writes from 7 December 2026 and serves no reads from 22 December 2026 ([Chroma's notice](https://www.trychroma.com/cloud-wind-down)). Distributed Chroma is the open-source, multi-service form of Chroma that Chroma Cloud is built on. It runs on Kubernetes, and it has what open-source Chroma refuses on a single node: the Search API, sparse vectors, BM25, SPANN and collection fork.
 
 [ChromaDB.Operator](https://chromadotnet.org/operator/) installs it for you: one `Chroma` resource gives the components of Chroma's Helm chart `distributed-chroma`, on your Postgres and your S3 bucket. ChromaDotNet is an independent project, not affiliated with Chroma.
 

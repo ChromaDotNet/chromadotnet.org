@@ -38,11 +38,11 @@ Cited in
 
 [**Semantic Kernel** Recommended for Chroma in .NET.](https://github.com/microsoft/semantic-kernel/blob/7e68276a4a85022dd4da255beae3263ab5cbf059/dotnet/src/VectorData/Chroma/README.md#L1) [**LangChain.Databases** Recommended for Chroma in its README.](https://github.com/tryAGI/LangChain.Databases/blob/17c118f863ef1437b4ecaa0222081eb045b38a87/README.md#L36) [**Microsoft Agent Framework** Listed among the .NET community projects.](https://learn.microsoft.com/en-us/agent-framework/integrations/community-projects#context-providers) [**.NET documentation** Listed among the vector store providers.](https://learn.microsoft.com/en-us/dotnet/ai/vector-stores/overview#vector-store-providers) [**.NET data ingestion** Linked for Chroma among the vector stores.](https://learn.microsoft.com/en-us/dotnet/ai/conceptual/data-ingestion)
 
-  * [Aspire Community Toolkit](https://github.com/CommunityToolkit/Aspire/blob/523b84b27c5d019d242d95c2252046ba3619303c/src/CommunityToolkit.Aspire.Chroma/CommunityToolkit.Aspire.Chroma.csproj#L12)CommunityToolkit.Aspire.Chroma: the Chroma client integration, in the Aspire Community Toolkit of the .NET Foundation, in beta on nuget.org.
+  * [Aspire Community Toolkit](https://github.com/CommunityToolkit/Aspire/blob/523b84b27c5d019d242d95c2252046ba3619303c/src/CommunityToolkit.Aspire.Chroma/CommunityToolkit.Aspire.Chroma.csproj#L12)CommunityToolkit.Aspire.Chroma: the Chroma client integration, in the Aspire Community Toolkit of the .NET Foundation, on nuget.org.
   * [BotSharp](https://github.com/SciSharp/BotSharp/blob/c8f632bf13bb22aed53c8ba63d41ee9e0e0fb75b/src/Plugins/BotSharp.Plugin.Chroma/BotSharp.Plugin.Chroma.csproj#L14)BotSharp.Plugin.Chroma: the Chroma vector database plugin of BotSharp, by SciSharp.
   * [LLM Tornado](https://github.com/lofcz/LLMTornado/blob/d619b5d4c6558094cc2fcb663a5d6b55e6871233/src/LlmTornado.VectorDatabases.ChromaDB/LlmTornado.VectorDatabases.ChromaDB.csproj#L17)LlmTornado.VectorDatabases.ChromaDB: the Chroma connector of LLM Tornado.
   * [eShopLite](https://github.com/Azure-Samples/eShopLite/blob/ae63e987b17e8db076914415ad289b28a18a76e0/scenarios/04-chromadb/src/Products/Products.csproj#L33)The Chroma scenario of the Azure sample, on Chroma 1.x.
-  * [Testcontainers for .NET](https://github.com/testcontainers/testcontainers-dotnet/blob/a6ce741af4dde9e8eb5f8c49bf2b90040b981187/tests/Testcontainers.Chroma.Tests/Testcontainers.Chroma.Tests.csproj#L14)Testcontainers.Chroma: the Chroma module of Testcontainers for .NET, tested with ChromaDotNet.Client. It ships with their next release.
+  * [Testcontainers for .NET](https://github.com/testcontainers/testcontainers-dotnet/blob/a6ce741af4dde9e8eb5f8c49bf2b90040b981187/tests/Testcontainers.Chroma.Tests/Testcontainers.Chroma.Tests.csproj#L14)Testcontainers.Chroma: the Chroma module of Testcontainers for .NET, tested with ChromaDotNet.Client. It ships from 4.17.0.
   * [Semantic Kernel documentation](https://learn.microsoft.com/en-us/semantic-kernel/concepts/vector-store-connectors/out-of-the-box-connectors/chroma-connector?pivots=programming-language-csharp)The C# page of the Chroma connector on Microsoft Learn: CommunityToolkit.VectorData.Chroma, built on ChromaDotNet.Client.
   * [Microsoft Agent Framework community projects](https://github.com/microsoft/agent-framework/blob/c808d823d9a00ee5f1209f8618fc2a62b27024d7/dotnet/samples/community-projects.md#L20)CommunityToolkit.VectorData.Chroma, built on ChromaDotNet.Client, in the catalog of the .NET community projects, on Microsoft Learn.
 
@@ -69,7 +69,7 @@ ChromaDotNet.Clientthe .NET client for the Chroma API
 
 Chroma and Chroma Cloud
 
-ChromaDotNet.Local, ChromaDotNet.Testcontainers and the Aspire hosting integration start Chroma: in your app without Docker, in your tests, and in the Aspire app host.
+ChromaDotNet.Local, Testcontainers.Chroma and the Aspire hosting integration start Chroma: in your app without Docker, in your tests, and in the Aspire app host.
 
 ### ChromaDotNet.Client
 
@@ -103,21 +103,21 @@ The default embedding function of Chroma for .NET: all-MiniLM-L6-v2, with the sa
 
 [Docs](https://chromadotnet.org/libraries/embeddings/)[GitHub](https://github.com/ChromaDotNet/ChromaDB.Embeddings)[NuGet](https://www.nuget.org/packages/ChromaDotNet.Embeddings)[Try it in your browser](https://codespaces.new/ChromaDotNet/ChromaDB.Local?quickstart=1)
 
-### ChromaDotNet.Testcontainers
+### Testcontainers.Chroma
 
-A Testcontainers for .NET module. It gives your tests a throwaway Chroma container.
+The Chroma module of Testcontainers for .NET. It gives your tests a throwaway Chroma container. It started here as ChromaDotNet.Testcontainers, now deprecated.
 
-`dotnet add package ChromaDotNet.Testcontainers`
+`dotnet add package Testcontainers.Chroma`
 
-[Docs](https://chromadotnet.org/libraries/testcontainers/)[GitHub](https://github.com/ChromaDotNet/ChromaDB.Testcontainers)[NuGet](https://www.nuget.org/packages/ChromaDotNet.Testcontainers)
+[Docs](https://chromadotnet.org/libraries/testcontainers/)[GitHub](https://github.com/testcontainers/testcontainers-dotnet/tree/develop/src/Testcontainers.Chroma)[NuGet](https://www.nuget.org/packages/Testcontainers.Chroma)
 
 ### CommunityToolkit.Aspire.Chroma
 
-Aspire integrations, in the Aspire Community Toolkit. Add Chroma to the app host and the client to your services, with health checks, traces and metrics. Beta. Until Aspire 17 is on NuGet, use ChromaDotNet.Aspire.Hosting 0.2.10 in the AppHost.
+Aspire integrations, in the Aspire Community Toolkit. Add Chroma to the app host and the client to your services, with health checks, traces and metrics. The hosting integration needs Aspire 17.
 
-`dotnet add package CommunityToolkit.Aspire.Chroma --prerelease`
+`dotnet add package CommunityToolkit.Aspire.Chroma`
 
-`dotnet add package ChromaDotNet.Aspire.Hosting --version 0.2.10`
+`dotnet add package CommunityToolkit.Aspire.Hosting.Chroma`
 
 [Docs](https://chromadotnet.org/libraries/aspire/)[GitHub](https://github.com/CommunityToolkit/Aspire/tree/main/src/CommunityToolkit.Aspire.Chroma)[NuGet (hosting)](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Chroma)[NuGet (client)](https://www.nuget.org/packages/CommunityToolkit.Aspire.Chroma)
 

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aspire integrations for Chroma, in the Aspire Community Toolkit</title>
-<meta name="description" content="The Chroma integrations for Aspire are in the Aspire Community Toolkit, in beta. Until Aspire 17 is on NuGet, use ChromaDotNet.Aspire.Hosting 0.2.10 in the AppHost.">
+<meta name="description" content="The Chroma integrations for Aspire, in the Aspire Community Toolkit: CommunityToolkit.Aspire.Hosting.Chroma for the AppHost, on Aspire 17, and CommunityToolkit.Aspire.Chroma for the services.">
 <link rel="icon" href="../../favicon.ico" sizes="any">
 <link rel="icon" href="../../assets/icon-48.png" sizes="48x48" type="image/png">
 <link rel="icon" href="../../assets/icon-96.png" sizes="96x96" type="image/png">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ChromaDotNet">
 <meta property="og:title" content="Aspire integrations for Chroma, in the Aspire Community Toolkit">
-<meta property="og:description" content="The Chroma integrations for Aspire are in the Aspire Community Toolkit, in beta. Until Aspire 17 is on NuGet, use ChromaDotNet.Aspire.Hosting 0.2.10 in the AppHost.">
+<meta property="og:description" content="The Chroma integrations for Aspire, in the Aspire Community Toolkit: CommunityToolkit.Aspire.Hosting.Chroma for the AppHost, on Aspire 17, and CommunityToolkit.Aspire.Chroma for the services.">
 <link rel="canonical" href="https://chromadotnet.org/libraries/aspire/">
 <meta property="og:url" content="https://chromadotnet.org/libraries/aspire/">
 <meta property="og:image" content="https://chromadotnet.org/assets/og.png">
@@ -186,16 +186,16 @@ ul.docs li { margin: 8px 0; }
     <div class="wrap">
       <p class="crumb"><a href="../">Libraries</a></p>
       <h1 class="name">Aspire integrations for Chroma</h1>
-      <p class="lead">The Chroma integrations for Aspire are part of the Aspire Community Toolkit, merged with <a href="https://github.com/CommunityToolkit/Aspire/pull/2219">CommunityToolkit/Aspire#2219</a>. They are on NuGet in beta, as CommunityToolkit.Aspire.Hosting.Chroma and CommunityToolkit.Aspire.Chroma. They started here as ChromaDotNet.Aspire.</p>
-      <ul class="facts"><li>Latest release <strong>17.0.0-beta.1051</strong></li><li><a href="https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Chroma">NuGet (hosting)</a></li><li><a href="https://www.nuget.org/packages/CommunityToolkit.Aspire.Chroma">NuGet (client)</a></li><li><a href="https://github.com/CommunityToolkit/Aspire/tree/main/src/CommunityToolkit.Aspire.Chroma">GitHub</a></li><li><a href="https://github.com/CommunityToolkit/Aspire/tree/main/src/CommunityToolkit.Aspire.Chroma#readme">Documentation</a></li><li><a href="https://github.com/CommunityToolkit/Aspire">Aspire Community Toolkit</a></li></ul>
+      <p class="lead">The Chroma integrations for Aspire are part of the Aspire Community Toolkit, merged with <a href="https://github.com/CommunityToolkit/Aspire/pull/2219">CommunityToolkit/Aspire#2219</a>. They are on NuGet as CommunityToolkit.<wbr>Aspire.<wbr>Hosting.<wbr>Chroma and CommunityToolkit.<wbr>Aspire.<wbr>Chroma. They started here as ChromaDotNet.Aspire.</p>
+      <ul class="facts"><li>Latest release <strong>17.0.0</strong></li><li><a href="https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Chroma">NuGet (hosting)</a></li><li><a href="https://www.nuget.org/packages/CommunityToolkit.Aspire.Chroma">NuGet (client)</a></li><li><a href="https://github.com/CommunityToolkit/Aspire/tree/main/src/CommunityToolkit.Aspire.Chroma">GitHub</a></li><li><a href="https://github.com/CommunityToolkit/Aspire/tree/main/src/CommunityToolkit.Aspire.Chroma#readme">Documentation</a></li><li><a href="https://github.com/CommunityToolkit/Aspire">Aspire Community Toolkit</a></li></ul>
     </div>
   </section>
 
   <section id="what">
     <div class="wrap">
       <h2>What they do</h2>
-      <ul class="docs"><li><a href="https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Chroma">CommunityToolkit.Aspire.Hosting.Chroma</a>: for the AppHost: <code>AddChroma</code>, <code>WithDataVolume</code>, <code>WithDataBindMount</code>. Image <code>chromadb/chroma:1.5.9</code>, health check on <code>/api/v2/heartbeat</code>. It needs Aspire 17.</li><li><a href="https://www.nuget.org/packages/CommunityToolkit.Aspire.Chroma">CommunityToolkit.Aspire.Chroma</a>: for a service: <code>AddChromaClient</code>, <code>AddKeyedChromaClient</code>, with ChromaDotNet.Client, a health check, traces and metrics. It connects to a Chroma server or to Chroma Cloud.</li></ul>
-      <p class="note">Until Aspire 17 is on NuGet, use <a href="https://www.nuget.org/packages/ChromaDotNet.Aspire.Hosting">ChromaDotNet.Aspire.Hosting</a> 0.2.10 in the AppHost: it has the same <code>AddChroma</code>, <code>WithDataVolume</code> and <code>WithDataBindMount</code>, for Aspire 13.6.</p>
+      <ul class="docs"><li><a href="https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Chroma">CommunityToolkit.<wbr>Aspire.<wbr>Hosting.<wbr>Chroma</a>: for the AppHost: <code>AddChroma</code>, <code>WithDataVolume</code>, <code>WithDataBindMount</code>. Image <code>chromadb/chroma:1.5.9</code>, health check on <code>/api/v2/heartbeat</code>. It needs Aspire 17.</li><li><a href="https://www.nuget.org/packages/CommunityToolkit.Aspire.Chroma">CommunityToolkit.Aspire.Chroma</a>: for a service: <code>AddChromaClient</code>, <code>AddKeyedChromaClient</code>, with ChromaDotNet.Client, a health check, traces and metrics. It connects to a Chroma server or to Chroma Cloud.</li></ul>
+      <p class="note"><a href="https://www.nuget.org/packages/ChromaDotNet.Aspire.Hosting">ChromaDotNet.Aspire.Hosting</a> is deprecated: it moved to CommunityToolkit.Aspire.Hosting.Chroma. An AppHost on Aspire 13 can keep using its 0.2.10, with the same <code>AddChroma</code>, <code>WithDataVolume</code> and <code>WithDataBindMount</code>: CommunityToolkit.Aspire.Hosting.Chroma needs Aspire 17.</p>
     </div>
   </section>
 
@@ -203,29 +203,32 @@ ul.docs li { margin: 8px 0; }
     <div class="wrap">
       <h2>Install</h2>
       <p>In the service:</p>
-      <div class="install"><code>dotnet add package CommunityToolkit.<wbr>Aspire.<wbr>Chroma --prerelease</code><button class="copy" type="button" data-copy="dotnet add package CommunityToolkit.Aspire.Chroma --prerelease">Copy</button></div>
-      <p>In the AppHost, until Aspire 17 is on NuGet:</p>
-      <div class="install"><code>dotnet add package ChromaDotNet.<wbr>Aspire.<wbr>Hosting --version 0.2.10</code><button class="copy" type="button" data-copy="dotnet add package ChromaDotNet.Aspire.Hosting --version 0.2.10">Copy</button></div>
-      <p class="note">The packages of the toolkit are in beta: <code>--prerelease</code> installs the latest one.</p>
+      <div class="install"><code>dotnet add package CommunityToolkit.<wbr>Aspire.<wbr>Chroma</code><button class="copy" type="button" data-copy="dotnet add package CommunityToolkit.Aspire.Chroma">Copy</button></div>
+      <p>In the AppHost, on Aspire 17:</p>
+      <div class="install"><code>dotnet add package CommunityToolkit.<wbr>Aspire.<wbr>Hosting.<wbr>Chroma</code><button class="copy" type="button" data-copy="dotnet add package CommunityToolkit.Aspire.Hosting.Chroma">Copy</button></div>
     </div>
   </section>
 
   <section id="example">
     <div class="wrap">
       <h2>Example</h2>
-      <p>Add Chroma to the AppHost, and the client to the service that uses it:</p>
+      <p>Add Chroma to the AppHost, and the client to the service that uses it. As in the templates of Aspire 17, the AppHost adds the service with <code>AddDotnetProject</code> and the path of its project file:</p>
       <div class="code"><div class="bar"><span>AppHost and service</span><button class="copy" type="button" data-copy="// AppHost
 var chroma = builder.AddChroma(&quot;chroma&quot;).WithDataVolume();
-builder.AddProject&lt;Projects.ApiService&gt;(&quot;api&quot;).WithReference(chroma).WaitFor(chroma);
+builder.AddDotnetProject(&quot;api&quot;, &quot;../ApiService/ApiService.csproj&quot;)
+    .WithReference(chroma)
+    .WaitFor(chroma);
 
 // Service
 builder.AddChromaClient(&quot;chroma&quot;);">Copy</button></div><pre><code><span class="c">// AppHost
 </span><span class="k">var</span> chroma = builder.AddChroma(<span class="s">&quot;chroma&quot;</span>).WithDataVolume();
-builder.AddProject&lt;<span class="t">Projects</span>.ApiService&gt;(<span class="s">&quot;api&quot;</span>).WithReference(chroma).WaitFor(chroma);
+builder.AddDotnetProject(<span class="s">&quot;api&quot;</span>, <span class="s">&quot;../ApiService/ApiService.csproj&quot;</span>)
+    .WithReference(chroma)
+    .WaitFor(chroma);
 
 <span class="c">// Service
 </span>builder.AddChromaClient(<span class="s">&quot;chroma&quot;</span>);</code></pre></div>
-      <p class="note">Tested on 14 November 2026: the AppHost code builds with ChromaDotNet.Aspire.Hosting 0.2.10, and the service code connects to Chroma 1.5.9 with CommunityToolkit.Aspire.Chroma 17.0.0-beta.1051.</p>
+      <p class="note">Tested on 7 December 2026: the AppHost code builds with CommunityToolkit.Aspire.Hosting.Chroma 17.0.0 on Aspire 17.0.1, and the service code connects to Chroma 1.5.9 with CommunityToolkit.Aspire.Chroma 17.0.0.</p>
     </div>
   </section>
 </main>

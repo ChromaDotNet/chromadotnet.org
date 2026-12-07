@@ -14,7 +14,7 @@ ChromaDotNet.Clientthe .NET client for the Chroma API
 
 Chroma and Chroma Cloud
 
-ChromaDotNet.Local, ChromaDotNet.Testcontainers and the Aspire hosting integration start Chroma: in your app without Docker, in your tests, and in the Aspire app host.
+ChromaDotNet.Local, Testcontainers.Chroma and the Aspire hosting integration start Chroma: in your app without Docker, in your tests, and in the Aspire app host.
 
 ### ChromaDotNet.Client
 
@@ -48,21 +48,21 @@ The default embedding function of Chroma for .NET: all-MiniLM-L6-v2, with the sa
 
 [Docs](https://chromadotnet.org/libraries/embeddings/)[GitHub](https://github.com/ChromaDotNet/ChromaDB.Embeddings)[NuGet](https://www.nuget.org/packages/ChromaDotNet.Embeddings)[Try it in your browser](https://codespaces.new/ChromaDotNet/ChromaDB.Local?quickstart=1)
 
-### ChromaDotNet.Testcontainers
+### Testcontainers.Chroma
 
-A Testcontainers for .NET module. It gives your tests a throwaway Chroma container.
+The Chroma module of Testcontainers for .NET. It gives your tests a throwaway Chroma container. It started here as ChromaDotNet.Testcontainers, now deprecated.
 
-`dotnet add package ChromaDotNet.Testcontainers`
+`dotnet add package Testcontainers.Chroma`
 
-[Docs](https://chromadotnet.org/libraries/testcontainers/)[GitHub](https://github.com/ChromaDotNet/ChromaDB.Testcontainers)[NuGet](https://www.nuget.org/packages/ChromaDotNet.Testcontainers)
+[Docs](https://chromadotnet.org/libraries/testcontainers/)[GitHub](https://github.com/testcontainers/testcontainers-dotnet/tree/develop/src/Testcontainers.Chroma)[NuGet](https://www.nuget.org/packages/Testcontainers.Chroma)
 
 ### CommunityToolkit.Aspire.Chroma
 
-Aspire integrations, in the Aspire Community Toolkit. Add Chroma to the app host and the client to your services, with health checks, traces and metrics. Beta. Until Aspire 17 is on NuGet, use ChromaDotNet.Aspire.Hosting 0.2.10 in the AppHost.
+Aspire integrations, in the Aspire Community Toolkit. Add Chroma to the app host and the client to your services, with health checks, traces and metrics. The hosting integration needs Aspire 17.
 
-`dotnet add package CommunityToolkit.Aspire.Chroma --prerelease`
+`dotnet add package CommunityToolkit.Aspire.Chroma`
 
-`dotnet add package ChromaDotNet.Aspire.Hosting --version 0.2.10`
+`dotnet add package CommunityToolkit.Aspire.Hosting.Chroma`
 
 [Docs](https://chromadotnet.org/libraries/aspire/)[GitHub](https://github.com/CommunityToolkit/Aspire/tree/main/src/CommunityToolkit.Aspire.Chroma)[NuGet (hosting)](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Chroma)[NuGet (client)](https://www.nuget.org/packages/CommunityToolkit.Aspire.Chroma)
 

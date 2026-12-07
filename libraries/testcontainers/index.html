@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ChromaDotNet.Testcontainers: Chroma in your .NET tests</title>
-<meta name="description" content="A Testcontainers for .NET module for Chroma: start a throwaway Chroma container in your tests. Installation, a first example and the documentation.">
+<title>ChromaDotNet.Testcontainers moved to Testcontainers.Chroma</title>
+<meta name="description" content="ChromaDotNet.Testcontainers moved to Testcontainers.Chroma, in Testcontainers for .NET: a throwaway Chroma container in your tests. Installation, an example, how to move and the history of the module.">
 <link rel="icon" href="../../favicon.ico" sizes="any">
 <link rel="icon" href="../../assets/icon-48.png" sizes="48x48" type="image/png">
 <link rel="icon" href="../../assets/icon-96.png" sizes="96x96" type="image/png">
@@ -13,8 +13,8 @@
 <meta name="theme-color" content="#0b1120">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ChromaDotNet">
-<meta property="og:title" content="ChromaDotNet.Testcontainers: Chroma in your .NET tests">
-<meta property="og:description" content="A Testcontainers for .NET module for Chroma: start a throwaway Chroma container in your tests. Installation, a first example and the documentation.">
+<meta property="og:title" content="ChromaDotNet.Testcontainers moved to Testcontainers.Chroma">
+<meta property="og:description" content="ChromaDotNet.Testcontainers moved to Testcontainers.Chroma, in Testcontainers for .NET: a throwaway Chroma container in your tests. Installation, an example, how to move and the history of the module.">
 <link rel="canonical" href="https://chromadotnet.org/libraries/testcontainers/">
 <meta property="og:url" content="https://chromadotnet.org/libraries/testcontainers/">
 <meta property="og:image" content="https://chromadotnet.org/assets/og.png">
@@ -186,15 +186,15 @@ ul.docs li { margin: 8px 0; }
     <div class="wrap">
       <p class="crumb"><a href="../">Libraries</a></p>
       <h1 class="name">ChromaDotNet.<wbr>Testcontainers</h1>
-      <p class="lead">A Testcontainers for .NET module for Chroma: start a throwaway Chroma container in your tests. The container is ready when the Chroma API answers its heartbeat, so the module works with any Chroma image, whatever its tag.</p>
-      <ul class="facts"><li>Latest release <strong>0.2.0</strong></li><li><a href="https://www.nuget.org/packages/ChromaDotNet.Testcontainers">NuGet</a></li><li><a href="https://github.com/ChromaDotNet/ChromaDB.Testcontainers">GitHub</a></li><li><a href="https://github.com/ChromaDotNet/ChromaDB.Testcontainers#readme">Documentation</a></li></ul>
+      <p class="lead">Moved to <a href="https://www.nuget.org/packages/Testcontainers.Chroma">Testcontainers.Chroma</a>, in <a href="https://github.com/testcontainers/testcontainers-dotnet">Testcontainers for .NET</a>. ChromaDotNet.Testcontainers is deprecated and its repository is archived. Testcontainers.Chroma starts a throwaway Chroma container in your tests. The container is ready when the Chroma API answers its heartbeat, so the module works with any Chroma image, whatever its tag.</p>
+      <ul class="facts"><li>Moved to <strong>Testcontainers.Chroma</strong></li><li><a href="https://www.nuget.org/packages/Testcontainers.Chroma">NuGet</a></li><li><a href="https://github.com/testcontainers/testcontainers-dotnet/tree/develop/src/Testcontainers.Chroma">GitHub</a></li><li><a href="https://dotnet.testcontainers.org/modules/chroma/">Module page</a></li><li><a href="https://github.com/ChromaDotNet/ChromaDB.Testcontainers">Archived repository</a></li></ul>
     </div>
   </section>
 
   <section id="install">
     <div class="wrap">
       <h2>Install</h2>
-      <div class="install"><code>dotnet add package ChromaDotNet.<wbr>Testcontainers</code><button class="copy" type="button" data-copy="dotnet add package ChromaDotNet.Testcontainers">Copy</button></div>
+      <div class="install"><code>dotnet add package Testcontainers.<wbr>Chroma</code><button class="copy" type="button" data-copy="dotnet add package Testcontainers.Chroma">Copy</button></div>
       <p>The example also uses the client:</p>
       <div class="install"><code>dotnet add package ChromaDotNet.<wbr>Client</code><button class="copy" type="button" data-copy="dotnet add package ChromaDotNet.Client">Copy</button></div>
     </div>
@@ -221,14 +221,25 @@ Console.WriteLine($&quot;{collection.Name} on {chroma.GetConnectionString()}&quo
 <span class="k">using</span> var client = <span class="k">new</span> <span class="t">ChromaClient</span>(chroma.GetConnectionString());
 <span class="k">var</span> collection = <span class="k">await</span> client.CreateCollectionAsync(<span class="s">&quot;documents&quot;</span>);
 <span class="t">Console</span>.WriteLine(<span class="s">$&quot;{collection.Name} on {chroma.GetConnectionString()}&quot;</span>);</code></pre></div>
-      <p class="note">Tested on 29 October 2026 with ChromaDotNet.Testcontainers 0.2.0 and ChromaDotNet.Client 2.18.1.</p>
+      <p class="note">Tested on 7 December 2026 with Testcontainers.Chroma 4.17.0 and ChromaDotNet.Client 2.23.1.</p>
     </div>
   </section>
 
-  <section id="origin">
+  <section id="moving">
     <div class="wrap">
-      <h2>Origin</h2>
-      <p>The module follows the structure of the Testcontainers for .NET modules. It was merged into Testcontainers for .NET as Testcontainers.Chroma in <a href="https://github.com/testcontainers/testcontainers-dotnet/pull/1784">testcontainers/testcontainers-dotnet#1784</a>. It ships with the next release of Testcontainers for .NET.</p>
+      <h2>Moving</h2>
+      <p>Change the package reference:</p>
+      <div class="install"><code>dotnet remove package ChromaDotNet.<wbr>Testcontainers</code><button class="copy" type="button" data-copy="dotnet remove package ChromaDotNet.Testcontainers">Copy</button></div>
+      <div class="install"><code>dotnet add package Testcontainers.<wbr>Chroma</code><button class="copy" type="button" data-copy="dotnet add package Testcontainers.Chroma">Copy</button></div>
+      <p>The namespace stays <code>Testcontainers.Chroma</code>. From 0.2.0 the API is the same. Testcontainers.Chroma needs Testcontainers 4.17.0 or later. The <a href="https://dotnet.testcontainers.org/modules/chroma/">module page</a> shows how to use it.</p>
+      <p>From 0.1.x, pass the image to the constructor, for example <code>new ChromaBuilder("chromadb/chroma:1.5.9")</code>, in place of <code>new ChromaBuilder()</code> or <code>ChromaBuilder.ChromaImage</code>. Use <code>ChromaBuilder.ChromaPort</code> in place of <code>ChromaBuilder.ChromaHttpPort</code>.</p>
+    </div>
+  </section>
+
+  <section id="history">
+    <div class="wrap">
+      <h2>History</h2>
+      <p>A <a href="https://dotnet.testcontainers.org/">Testcontainers for .NET</a> module for <a href="https://www.trychroma.com/">Chroma</a>, published as <code>ChromaDotNet.Testcontainers</code> from 0.1.0 to 0.2.0. It started as a copy of the Qdrant module of Testcontainers for .NET, under the MIT license. Testcontainers for .NET accepted it in <a href="https://github.com/testcontainers/testcontainers-dotnet/pull/1784">testcontainers/testcontainers-dotnet#1784</a> and ships it from 4.17.0.</p>
     </div>
   </section>
 </main>

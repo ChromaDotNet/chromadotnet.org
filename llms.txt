@@ -20,7 +20,7 @@ Notes for assistants:
 - [CommunityToolkit.VectorData.Chroma](https://chromadotnet.org/libraries/vectordata/index.md): Chroma for Microsoft.Extensions.VectorData, in the AI Community Toolkit.
 - [ChromaDotNet.Local](https://chromadotnet.org/libraries/local/index.md): Chroma in .NET without Docker and without Python.
 - [ChromaDotNet.Embeddings](https://chromadotnet.org/libraries/embeddings/index.md): all-MiniLM-L6-v2 in ONNX, and Qwen3-Embedding-0.6B and SPLADE on your machine.
-- [ChromaDotNet.Testcontainers](https://chromadotnet.org/libraries/testcontainers/index.md): a throwaway Chroma container in your tests.
+- [Testcontainers.Chroma](https://chromadotnet.org/libraries/testcontainers/index.md): a throwaway Chroma container in your tests, in Testcontainers for .NET. It was ChromaDotNet.Testcontainers.
 - [Aspire integrations](https://chromadotnet.org/libraries/aspire/index.md)
 - [All the libraries](https://chromadotnet.org/libraries/index.md)
 - [Compatibility](https://chromadotnet.org/compatibility/index.md): Chroma versions, .NET versions and platforms.

@@ -6,7 +6,7 @@ Source: https://chromadotnet.org/libraries/embeddings/
 
 The default embedding function of Chroma for .NET: all-MiniLM-L6-v2 in ONNX, with the same vectors as the Python client. An `IEmbeddingGenerator` of Microsoft.Extensions.AI, for ChromaDotNet.Client. It also computes the two hosted embedding functions of Chroma Cloud on your machine: `chroma-cloud-qwen` and `chroma-cloud-splade`.
 
-  * Latest release **1.0.0-preview.6**
+  * Latest release **1.0.0-preview.7**
   * [NuGet](https://www.nuget.org/packages/ChromaDotNet.Embeddings)
   * [GitHub](https://github.com/ChromaDotNet/ChromaDB.Embeddings)
   * [Documentation](https://github.com/ChromaDotNet/ChromaDB.Embeddings#readme)

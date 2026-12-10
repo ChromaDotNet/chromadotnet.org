@@ -6,7 +6,7 @@ Source: https://chromadotnet.org/libraries/client/
 
 A .NET client for Chroma and Chroma Cloud, tested with Chroma 0.4.10 to 1.5.9, with VecturaDB 1.0.0-preview.10.post1, and with distributed Chroma, the one Chroma Cloud runs on, both on Chroma Cloud and on Kubernetes. It covers collections, tenants and databases, records and nearest neighbor queries with filters, the Search API with hybrid BM25 search, conditional transactions, and OpenTelemetry traces and metrics.
 
-  * Latest release **2.23.1**
+  * Latest release **2.24.0**
   * [NuGet](https://www.nuget.org/packages/ChromaDotNet.Client)
   * [GitHub](https://github.com/ChromaDotNet/ChromaDB.Client)
   * [Documentation](https://github.com/ChromaDotNet/ChromaDB.Client#readme)

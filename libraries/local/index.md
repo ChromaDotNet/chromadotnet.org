@@ -15,7 +15,7 @@ Chroma on your machine, without Docker and without Python. `ChromaLocalServer.St
 ## Engines
 
   * [ChromaDotNet.Local.ChromaDB](https://www.nuget.org/packages/ChromaDotNet.Local.ChromaDB): Chroma 1.5.9, with the executables for Windows x64, Linux x64 and arm64 (glibc 2.28 and later), macOS x64 and arm64, in its runtime packages. With the property `ChromaDotNetLocalChromaDBDownload` set to `true` in the project, the first start downloads the one of its platform instead.
-  * [ChromaDotNet.Local.VecturaDB](https://www.nuget.org/packages/ChromaDotNet.Local.VecturaDB): [VecturaDB](https://chromadotnet.org/vecturadb/) 1.0.0-preview.3. The first start downloads the executable of its platform, for Windows x64, Linux x64 and arm64, macOS x64 and arm64, from the GitHub release of VecturaDB, and checks its SHA-256 hash.
+  * [ChromaDotNet.Local.VecturaDB](https://www.nuget.org/packages/ChromaDotNet.Local.VecturaDB): [VecturaDB](https://chromadotnet.org/vecturadb/) 1.0.0-preview.11. The first start downloads the executable of its platform, for Windows x64, Linux x64 and arm64, macOS x64 and arm64, from the GitHub release of VecturaDB, and checks its SHA-256 hash.
 
 ## Install
 

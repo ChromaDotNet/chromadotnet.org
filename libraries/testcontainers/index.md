@@ -10,6 +10,7 @@ Moved to [Testcontainers.Chroma](https://www.nuget.org/packages/Testcontainers.C
   * [NuGet](https://www.nuget.org/packages/Testcontainers.Chroma)
   * [GitHub](https://github.com/testcontainers/testcontainers-dotnet/tree/develop/src/Testcontainers.Chroma)
   * [Module page](https://dotnet.testcontainers.org/modules/chroma/)
+  * [Testcontainers.com](https://testcontainers.com/modules/chroma/)
   * [Archived repository](https://github.com/ChromaDotNet/ChromaDB.Testcontainers)
 
 ## Install

@@ -194,16 +194,20 @@ footer p { margin: 0 0 8px; }
 <li><code>ChromaDotNet.Client</code>: System.Text.Json, System.Diagnostics.DiagnosticSource, System.Memory and Microsoft.Extensions.AI.Abstractions, all from Microsoft.</li>
 <li><code>ChromaDotNet.Client.DependencyInjection</code>: the client, Microsoft.Extensions.DependencyInjection.Abstractions and Microsoft.Extensions.Http.</li>
 </ul>
+<h2>Security fixes</h2>
+<ul>
+<li><a href="https://github.com/ChromaDotNet/ChromaDB.Client/releases/tag/v2.24.1">2.24.1</a>, 14 December 2026: on .NET Framework, <code>ChromaDotNet.Client</code> brings System.Text.Json 10.0.16 in place of 10.0.12, which is in the affected range of <a href="https://github.com/advisories/GHSA-jhxf-6qff-p2jg">CVE-2026-128145</a> and <a href="https://github.com/advisories/GHSA-mr7c-36pq-2g89">CVE-2026-136570</a>. The .NET Standard 2.0 build keeps System.Text.Json 8.0.6, outside the affected ranges. The .NET 10 build uses the System.Text.Json of the runtime, which the .NET runtime 10.0.16 fixes.</li>
+</ul>
 <h2>Verifying a package</h2>
 <p>The latest <a href="https://github.com/ChromaDotNet/ChromaDB.Client/releases/latest">GitHub release</a> has the packages that the CI built from the version tag, with their Sigstore signatures and their build provenance. nuget.org serves the same packages with its repository signature added. So the two files have different hashes, and each check works on one of them.</p>
 <p>On the package from the GitHub release, with Cosign 3 or later:</p>
-<pre><code>cosign verify-blob ChromaDotNet.Client.2.24.0.nupkg --bundle ChromaDotNet.Client.2.24.0.nupkg.sigstore.json --certificate-identity-regexp '^https://github[.]com/ChromaDotNet/ChromaDB[.]Client/[.]github/workflows/release-assets[.]yml@' --certificate-oidc-issuer https://token.actions.githubusercontent.com
+<pre><code>cosign verify-blob ChromaDotNet.Client.2.24.1.nupkg --bundle ChromaDotNet.Client.2.24.1.nupkg.sigstore.json --certificate-identity-regexp '^https://github[.]com/ChromaDotNet/ChromaDB[.]Client/[.]github/workflows/release-assets[.]yml@' --certificate-oidc-issuer https://token.actions.githubusercontent.com
 </code></pre>
 <p>On the package from the GitHub release, with the GitHub CLI:</p>
-<pre><code>gh attestation verify ChromaDotNet.Client.2.24.0.nupkg --bundle provenance-v2.24.0.intoto.jsonl --repo ChromaDotNet/ChromaDB.Client --signer-workflow ChromaDotNet/ChromaDB.Client/.github/workflows/ci.yml --source-ref refs/tags/v2.24.0
+<pre><code>gh attestation verify ChromaDotNet.Client.2.24.1.nupkg --bundle provenance-v2.24.1.intoto.jsonl --repo ChromaDotNet/ChromaDB.Client --signer-workflow ChromaDotNet/ChromaDB.Client/.github/workflows/ci.yml --source-ref refs/tags/v2.24.1
 </code></pre>
 <p>On the package from nuget.org:</p>
-<pre><code>dotnet nuget verify --all ChromaDotNet.Client.2.24.0.nupkg
+<pre><code>dotnet nuget verify --all ChromaDotNet.Client.2.24.1.nupkg
 </code></pre>
 <h2>Reporting a vulnerability</h2>
 <p>Do not report a vulnerability in a public issue. Report it privately on GitHub: <a href="https://github.com/ChromaDotNet/ChromaDB.Client/security/advisories/new">Report a vulnerability</a>. We acknowledge the report within 7 days, and confirm or rule it out within 14 days. Security fixes go into the latest release.</p>

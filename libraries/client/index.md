@@ -6,7 +6,7 @@ Source: https://chromadotnet.org/libraries/client/
 
 A .NET client for Chroma and Chroma Cloud, tested with Chroma 0.4.10 to 1.5.9, with VecturaDB 1.0.0-preview.10.post1, and with distributed Chroma, the one Chroma Cloud runs on, both on Chroma Cloud and on Kubernetes. It covers collections, tenants and databases, records and nearest neighbor queries with filters, the Search API with hybrid BM25 search, conditional transactions, and OpenTelemetry traces and metrics.
 
-  * Latest release **2.24.0**
+  * Latest release **2.24.1**
   * [NuGet](https://www.nuget.org/packages/ChromaDotNet.Client)
   * [GitHub](https://github.com/ChromaDotNet/ChromaDB.Client)
   * [Documentation](https://github.com/ChromaDotNet/ChromaDB.Client#readme)
@@ -93,4 +93,4 @@ Tested with Chroma 1.5.9, VecturaDB and Chroma Cloud, also from each one into th
   * [Sparse vectors and schema](https://github.com/ChromaDotNet/ChromaDB.Client/blob/main/docs/sparse-vectors-and-schema.md): sparse vectors, BM25 indexes and the indexes of a schema.
   * [Platforms](https://github.com/ChromaDotNet/ChromaDB.Client/blob/main/docs/platforms.md): the builds, trimming and NativeAOT.
 
-The [compatibility table](https://chromadotnet.org/compatibility/) shows every check of the latest release on Chroma 1.5.9, and of 2.23.1 on Chroma Cloud, on each .NET runtime and platform.
+The [compatibility table](https://chromadotnet.org/compatibility/) shows every check of 2.24.0 on Chroma 1.5.9, and of 2.23.1 on Chroma Cloud, on each .NET runtime and platform. 2.24.1 changes only the System.Text.Json package on .NET Framework.

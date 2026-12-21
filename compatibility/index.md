@@ -16,7 +16,7 @@ Source: https://chromadotnet.org/compatibility/
   * **Environments:** 31, 2182 checks run
   * **Generated:** 2026-12-11 10:36 UTC
 
-✓ every check passed · ✗ a check failed · ⚠ passed, with a defect of the Chroma server noted below · — not on a single server: a feature of distributed Chroma, the one Chroma Cloud runs on, and the check verified that the client reports the error of the server as documented · on Chroma Cloud, — is what an API key cannot do, with the error the check verified · ¹ a note under the table · a blank cell: the row is not about that column (the quotas of Chroma Cloud on a single server; on Chroma Cloud, the checks with no server or with a local container)
+✓ every check passed · ✗ a check failed · ⚠ passed, with a defect of the Chroma server noted below · — not on a single server: a feature of distributed Chroma, the engine behind Chroma Cloud, and the check verified that the client reports the error of the server as documented · on Chroma Cloud, — is what an API key cannot do, with the error the check verified · ¹ a note under the table · a blank cell: the row is not about that column (the quotas of Chroma Cloud on a single server; on Chroma Cloud, the checks with no server or with a local container)
 
 ## By feature
 
@@ -206,7 +206,7 @@ Chroma Cloud, AWS us-east-1 · .NET 10 · x64 | cloud_aws-us-east-1 | Chroma Clo
 
 ### Search API (basics, filtering, ranking, group by, hybrid, pagination, batch)
 
-  * — SearchAsync: distributed Chroma, the one Chroma Cloud runs on, has the Search API; a single server answers 501, which the client throws as a ChromaException
+  * — SearchAsync: distributed Chroma, the engine behind Chroma Cloud, has the Search API; a single server answers 501, which the client throws as a ChromaException
   * ✓ basics: knn, limit, select
   * ✓ filtering: where, where_document, ids
   * ✓ ranking: sums and products of rankings

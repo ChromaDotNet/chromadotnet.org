@@ -12,7 +12,7 @@ CommunityToolkit.Aspire.ChromaAspire client integration
 
 ChromaDotNet.Clientthe .NET client for the Chroma API
 
-Chroma and Chroma Cloud
+Chroma, on a single node and distributed, the engine behind Chroma Cloud
 
 ChromaDotNet.Local, Testcontainers.Chroma and the Aspire hosting integration start Chroma: in your app without Docker, in your tests, and in the Aspire app host.
 

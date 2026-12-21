@@ -1,6 +1,6 @@
 Source: https://chromadotnet.org/
 
-# .NET client and libraries for Chroma and Chroma Cloud
+# .NET client and libraries for Chroma, on a single node and distributed, the engine behind Chroma Cloud
 
 A client for the [Chroma](https://www.trychroma.com/) API, a Microsoft.Extensions.VectorData provider, a Testcontainers module, Aspire integrations, Chroma without Docker, and the default embedding function of Chroma. We test the client with Chroma 0.4.10 to 1.5.9 and with Chroma Cloud: see the [compatibility table](https://chromadotnet.org/compatibility/).
 

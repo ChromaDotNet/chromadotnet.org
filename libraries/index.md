@@ -18,7 +18,7 @@ ChromaDotNet.Local, Testcontainers.Chroma and the Aspire hosting integration sta
 
 ### ChromaDotNet.Client
 
-The client covers every operation in the Chroma v2 API, including Chroma Cloud. It runs on .NET 8 and later (including .NET 10), .NET Framework 4.6.2 and .NET Standard 2.0 platforms. For dependency injection, use ChromaDotNet.Client.DependencyInjection.
+The client covers every operation in the Chroma v2 API, including those of distributed Chroma, the engine behind Chroma Cloud. It runs on .NET 8 and later (including .NET 10), .NET Framework 4.6.2 and .NET Standard 2.0 platforms. For dependency injection, use ChromaDotNet.Client.DependencyInjection.
 
 `dotnet add package ChromaDotNet.Client`
 

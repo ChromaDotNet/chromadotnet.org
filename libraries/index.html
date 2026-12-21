@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Libraries: ChromaDotNet</title>
-<meta name="description" content="The ChromaDotNet libraries for Chroma and Chroma Cloud: the client, the Microsoft.Extensions.VectorData provider, the Testcontainers module, the Aspire integrations, Chroma without Docker, and the default embedding function of Chroma.">
+<meta name="description" content="The ChromaDotNet libraries for Chroma, on a single node and distributed, the engine behind Chroma Cloud: the client, the Microsoft.Extensions.VectorData provider, the Testcontainers module, the Aspire integrations, Chroma without Docker, and the default embedding function of Chroma.">
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../assets/icon-48.png" sizes="48x48" type="image/png">
 <link rel="icon" href="../assets/icon-96.png" sizes="96x96" type="image/png">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ChromaDotNet">
 <meta property="og:title" content="Libraries: ChromaDotNet">
-<meta property="og:description" content="The ChromaDotNet libraries for Chroma and Chroma Cloud: the client, the Microsoft.Extensions.VectorData provider, the Testcontainers module, the Aspire integrations, Chroma without Docker, and the default embedding function of Chroma.">
+<meta property="og:description" content="The ChromaDotNet libraries for Chroma, on a single node and distributed, the engine behind Chroma Cloud: the client, the Microsoft.Extensions.VectorData provider, the Testcontainers module, the Aspire integrations, Chroma without Docker, and the default embedding function of Chroma.">
 <link rel="canonical" href="https://chromadotnet.org/libraries/">
 <meta property="og:url" content="https://chromadotnet.org/libraries/">
 <meta property="og:image" content="https://chromadotnet.org/assets/og.png">
@@ -170,26 +170,26 @@ footer p { margin: 0 0 8px; }
     <div class="wrap">
       <h2>Libraries</h2>
       <p class="sub">ChromaDotNet.Client is the .NET client for Chroma. The Microsoft.Extensions.VectorData provider and the Aspire client integration are built on it.</p>
-      <div class="stack" role="img" aria-label="Your app uses the VectorData provider or the Aspire client integration, which are built on ChromaDotNet.Client, which talks to Chroma and Chroma Cloud.">
+      <div class="stack" role="img" aria-label="Your app uses the VectorData provider or the Aspire client integration, which are built on ChromaDotNet.Client, which talks to Chroma, on a single node and distributed, the engine behind Chroma Cloud.">
         <div class="layer layer-edge">Your app: Semantic Kernel, Agent Framework, Aspire services</div>
         <div class="layer-row">
           <div class="layer">CommunityToolkit.VectorData.Chroma<span>Microsoft.Extensions.VectorData provider, in the AI Community Toolkit</span></div>
           <div class="layer">CommunityToolkit.Aspire.Chroma<span>Aspire client integration</span></div>
         </div>
         <div class="layer layer-core">ChromaDotNet.Client<span>the .NET client for the Chroma API</span></div>
-        <div class="layer layer-edge">Chroma and Chroma Cloud</div>
+        <div class="layer layer-edge">Chroma, on a single node and distributed, the engine behind Chroma Cloud</div>
         <p class="stack-note">ChromaDotNet.Local, Testcontainers.Chroma and the Aspire hosting integration start Chroma: in your app without Docker, in your tests, and in the Aspire app host.</p>
       </div>
       <div class="grid">
         <article class="lib">
           <h3>ChromaDotNet.<wbr>Client</h3>
-          <p>The client covers every operation in the Chroma v2 API, including Chroma Cloud. It runs on .NET 8 and later (including .NET 10), .NET Framework 4.6.2 and .NET Standard 2.0 platforms. For dependency injection, use ChromaDotNet.<wbr>Client.<wbr>DependencyInjection.</p>
+          <p>The client covers every operation in the Chroma v2 API, including those of distributed Chroma, the engine behind Chroma Cloud. It runs on .NET 8 and later (including .NET 10), .NET Framework 4.6.2 and .NET Standard 2.0 platforms. For dependency injection, use ChromaDotNet.<wbr>Client.<wbr>DependencyInjection.</p>
           <div class="install"><code>dotnet add package ChromaDotNet.<wbr>Client</code><button class="copy" type="button" data-copy="dotnet add package ChromaDotNet.Client">Copy</button></div>
           <div class="more"><a href="client/">Docs</a><a href="https://github.com/ChromaDotNet/ChromaDB.Client">GitHub</a><a href="https://www.nuget.org/packages/ChromaDotNet.Client">NuGet</a><a href="https://github.com/ChromaDotNet/ChromaDB.Client/blob/main/docs/COMPATIBILITY.md">Tested versions</a></div>
         </article>
         <article class="lib">
           <h3>CommunityToolkit.<wbr>VectorData.<wbr>Chroma</h3>
-          <p>The Chroma provider for Microsoft.Extensions.VectorData, in the AI Community Toolkit of the .NET Foundation. Use it with Semantic Kernel, Agent Framework or any code written against the abstractions. It supports hybrid search on distributed Chroma, the one Chroma Cloud runs on, and on VecturaDB. Recommended by <a href="https://github.com/microsoft/semantic-kernel/blob/7e68276a4a85022dd4da255beae3263ab5cbf059/dotnet/src/VectorData/Chroma/README.md#L1">Semantic Kernel</a> and listed among the <a href="https://learn.microsoft.com/en-us/agent-framework/integrations/community-projects#context-providers">.NET community projects</a> of Microsoft Agent Framework.</p>
+          <p>The Chroma provider for Microsoft.Extensions.VectorData, in the AI Community Toolkit of the .NET Foundation. Use it with Semantic Kernel, Agent Framework or any code written against the abstractions. It supports hybrid search on distributed Chroma, the engine behind Chroma Cloud, and on VecturaDB. Recommended by <a href="https://github.com/microsoft/semantic-kernel/blob/7e68276a4a85022dd4da255beae3263ab5cbf059/dotnet/src/VectorData/Chroma/README.md#L1">Semantic Kernel</a> and listed among the <a href="https://learn.microsoft.com/en-us/agent-framework/integrations/community-projects#context-providers">.NET community projects</a> of Microsoft Agent Framework.</p>
           <div class="install"><code>dotnet add package CommunityToolkit.<wbr>VectorData.<wbr>Chroma --prerelease</code><button class="copy" type="button" data-copy="dotnet add package CommunityToolkit.VectorData.Chroma --prerelease">Copy</button></div>
           <div class="more"><a href="vectordata/">Docs</a><a href="https://github.com/CommunityToolkit/AI/tree/main/MEVD/src/Chroma">GitHub</a><a href="https://www.nuget.org/packages/CommunityToolkit.VectorData.Chroma">NuGet</a></div>
         </article>

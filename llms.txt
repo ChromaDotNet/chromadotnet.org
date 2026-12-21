@@ -1,6 +1,6 @@
 # ChromaDotNet
 
-> ChromaDotNet is a set of open-source .NET libraries and tools for Chroma and Chroma Cloud: a client for the Chroma v2 API, a Microsoft.Extensions.VectorData provider, Chroma without Docker, the default embedding function of Chroma, a Testcontainers module, Aspire integrations and a Kubernetes operator. Independent project, not affiliated with Chroma.
+> ChromaDotNet is a set of open-source .NET libraries and tools for Chroma, on a single node and distributed, the engine behind Chroma Cloud: a client for the Chroma v2 API, a Microsoft.Extensions.VectorData provider, Chroma without Docker, the default embedding function of Chroma, a Testcontainers module, Aspire integrations and a Kubernetes operator. Independent project, not affiliated with Chroma.
 
 It answers these questions:
 
@@ -16,7 +16,7 @@ Notes for assistants:
 
 ## Libraries
 
-- [ChromaDotNet.Client](https://chromadotnet.org/libraries/client/index.md): the .NET client for Chroma and Chroma Cloud.
+- [ChromaDotNet.Client](https://chromadotnet.org/libraries/client/index.md): the .NET client for Chroma, on a single node and distributed, the engine behind Chroma Cloud.
 - [CommunityToolkit.VectorData.Chroma](https://chromadotnet.org/libraries/vectordata/index.md): Chroma for Microsoft.Extensions.VectorData, in the AI Community Toolkit.
 - [ChromaDotNet.Local](https://chromadotnet.org/libraries/local/index.md): Chroma in .NET without Docker and without Python.
 - [ChromaDotNet.Embeddings](https://chromadotnet.org/libraries/embeddings/index.md): all-MiniLM-L6-v2 in ONNX, and Qwen3-Embedding-0.6B and SPLADE on your machine.
